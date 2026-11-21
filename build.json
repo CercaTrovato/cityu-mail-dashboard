@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "commit": "cb4f7d8f04d9b3782e73dd11f41057f3399eb77a",
-  "data_as_of": "2026-11-05T19:39:17+08:00",
-  "action_count": 79,
-  "index_bytes": 95068,
-  "index_sha256": "9e8b8794c1c6974534e7a1a93ca5429f89e484582211e7ebbd28f33c79c352d4"
+  "commit": "34535d8c8993403cfbcf77e972def94bec6b9a22",
+  "data_as_of": "2026-11-21T16:53:07+08:00",
+  "action_count": 90,
+  "index_bytes": 102865,
+  "index_sha256": "a959bba8fcba121a88788b304063a46dec4f3c3e6db03634b5571e85c8d98e9e"
 }
